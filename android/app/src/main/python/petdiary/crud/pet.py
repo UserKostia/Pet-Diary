@@ -4,10 +4,10 @@ from typing import Optional, Iterable
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from ..db import get_session
-from ..models.pet import Pet
+from ..db.db import get_session
+from ..db.models.pet import Pet
 
-from ..helpers.helper import asdict_pet
+from ..db.helpers.helper import asdict_pet
 
 
 def add_pet(files_dir: str, name: str, birthday: Optional[str] = None,

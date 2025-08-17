@@ -2,9 +2,9 @@ from __future__ import annotations
 from typing import Optional
 from sqlalchemy import select
 
-from ..db import get_session
-from ..models.reminder import Reminder
-from ..helpers.helper import asdict_reminder
+from ..db.db import get_session
+from ..db.models.reminder import Reminder
+from ..db.helpers.helper import asdict_reminder
 
 
 def add_reminder(

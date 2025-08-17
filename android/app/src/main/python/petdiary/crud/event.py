@@ -4,10 +4,10 @@ from datetime import datetime
 
 from sqlalchemy import select
 
-from ..db import get_session
-from ..models.event import Event
+from ..db.db import get_session
+from ..db.models.event import Event
 
-from ..helpers.helper import asdict_event
+from ..db.helpers.helper import asdict_event
 
 
 def add_event(files_dir: str, pet_id: int, event_type: str,
