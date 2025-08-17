@@ -1,12 +1,13 @@
 from __future__ import annotations
 
-from typing import Optional
+from typing import Optional, TYPE_CHECKING
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy import String, Text, Index, ForeignKey
 
 from .base import Base
-from .pet import Pet
-from .reminder import Reminder
+
+if TYPE_CHECKING:
+    from .pet import Pet
 
 
 class Event(Base):
