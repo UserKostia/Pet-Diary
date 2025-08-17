@@ -1,4 +1,11 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'com.chaquo.python'
+}
+
 python {
+    // buildPython "C:/Python311/python.exe" // за потреби
     pip {
         install "SQLAlchemy==2.0.31"
     }
