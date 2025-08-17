@@ -10,7 +10,7 @@ desktop.ini
 ._*
 
 # --- DB ---
-.pet_diary.db
+pet_diary.db
 
 # --- Editors/IDEs ---
 .vscode/
