@@ -1,0 +1,63 @@
+# ==============================
+# Root .gitignore for Pet Diary
+# Android (Kotlin) + Chaquopy (Python) + Windows
+# ==============================
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+._*
+
+# --- Editors/IDEs ---
+.vscode/
+.idea/
+*.iml
+
+# --- Python (Chaquopy sources under app/src/main/python) ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+.python-version
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# --- Secrets / env ---
+.env
+.env.*
+secrets.json
+keystore.properties
+
+# --- Android / Gradle ---
+.gradle/
+.cxx/
+.externalNativeBuild/
+local.properties
+**/build/
+android/build/
+android/app/build/
+captures/
+
+# Android outputs
+*.apk
+*.aab
+
+# --- Crash/Logs ---
+*.log
+
+# --- Backups/Artifacts ---
+*.prev
+*.pdiary
+!shared/samples/*.pdiary   # keep sample backups if you add them here
+
+# --- Node (if added later) ---
+node_modules/
+
+# --- Misc ---
+# If you ever add Firebase, decide whether to track google-services.json:
+# google-services.json
