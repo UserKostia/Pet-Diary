@@ -1,0 +1,5 @@
+python {
+    pip {
+        install "SQLAlchemy==2.0.31"
+    }
+}
